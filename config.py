@@ -1,0 +1,18 @@
+import pygame
+
+# Window Setup
+WIDTH = 800
+HEIGHT = 600
+FPS = 60
+
+# Design & Colors (RGB)
+COLOR_BG = (25, 25, 35)
+COLOR_RACKET = (0, 255, 150)
+COLOR_SHUTTLE = (255, 255, 255)
+COLOR_TEXT = (255, 255, 255)
+COLOR_BLOCK = (90, 20, 140)
+
+# Game State Constants
+STATE_START = 0
+STATE_PLAYING = 1
+STATE_WIN = 2
