@@ -21,7 +21,7 @@ To run this game on your computer, you need [Python](https://www.python.org/down
 
 1. **Download the code:**
    ```bash
-   git clone [https://github.com/RedX7486/Badminton-Breakout.git](https://github.com/RedX7486/Badminton-Breakout.git)
+   git clone https://github.com/RedX7486/Badminton-Breakout.git
    cd badminton-breakout
 
 
